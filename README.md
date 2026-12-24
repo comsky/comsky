@@ -12,11 +12,12 @@ coding agents, covering code review, commits and PRs, docs, research, and parall
 
     npx skills add comsky/remy-skill-recipes
 
-## Open source
+## Upstream patches
 
-- **delta-kernel-rs**: let FFI engines share one task executor instead of keeping a thread each ([#4251](https://github.com/delta-io/delta-kernel-rs/pull/4251))
-- **ClickHouse**: run all DeltaLake kernel engines on one shared executor ([#143007](https://github.com/ClickHouse/ClickHouse/pull/143007), in review), plus the LLVM TSan backport it needs ([#187](https://github.com/ClickHouse/llvm-project/pull/187))
-- **vLLM**: fix a CPU backend crash with encoder-only models ([#24348](https://github.com/vllm-project/vllm/pull/24348))
+Occasional fixes to projects I use:
+
+- Let FFI engines share one task executor instead of keeping a thread each ([delta-kernel-rs#4251](https://github.com/delta-io/delta-kernel-rs/pull/4251))
+- Fix a CPU backend crash with encoder-only models ([vllm#24348](https://github.com/vllm-project/vllm/pull/24348))
 
 ## What I work on
 
