@@ -16,6 +16,7 @@ coding agents, covering code review, commits and PRs, docs, research, and parall
 
 Occasional fixes to projects I use:
 
+- Run all DeltaLake kernel engines on one shared thread pool, so threads no longer grow with the number of tables ([ClickHouse#143007](https://github.com/ClickHouse/ClickHouse/pull/143007))
 - Let FFI engines share one task executor instead of keeping a thread each ([delta-kernel-rs#4251](https://github.com/delta-io/delta-kernel-rs/pull/4251))
 - Fix a CPU backend crash with encoder-only models ([vllm#24348](https://github.com/vllm-project/vllm/pull/24348))
 
